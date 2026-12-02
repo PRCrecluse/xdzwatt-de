@@ -1,0 +1,7 @@
+# XDZWATT · Wechselrichter
+
+Deutschsprachige Produktinformationen zu 12-V-Sinus-Wechselrichtern und zur Auswahl eines Wechselrichters für Wohnmobile.
+
+## Deutsch
+
+- [Modellübersicht und Wohnmobil-Ratgeber](https://prcrecluse.github.io/xdzwatt-de/de/wechselrichter-index.md)
